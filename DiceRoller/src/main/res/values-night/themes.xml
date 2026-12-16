@@ -1,0 +1,16 @@
+<resources>
+    <color name="screen">#1D1B20</color>
+    <color name="ink">#E7E1E8</color>
+    <color name="accent">#D0BCFF</color>
+    <color name="on_accent">#381E72</color>
+    <color name="panel">#494153</color>
+    <style name="Theme.Task2" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/accent</item>
+        <item name="colorOnPrimary">@color/on_accent</item>
+        <item name="colorSurface">@color/screen</item>
+        <item name="colorOnSurface">@color/ink</item>
+        <item name="android:windowBackground">@color/screen</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+    </style>
+</resources>

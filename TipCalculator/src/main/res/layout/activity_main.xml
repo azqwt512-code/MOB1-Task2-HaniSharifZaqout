@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@color/screen" android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingHorizontal="24dp" android:paddingVertical="18dp" android:layout_gravity="center_vertical" android:orientation="vertical">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="@color/ink" android:text="@string/calc" android:textSize="18sp" />
+        <com.google.android.material.textfield.TextInputLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="14dp" android:hint="@string/bill" app:startIconDrawable="@drawable/ic_bill" app:startIconTint="@color/ink" style="@style/Widget.Material3.TextInputLayout.FilledBox" app:boxBackgroundColor="@color/panel">
+            <com.google.android.material.textfield.TextInputEditText android:id="@+id/bill_amount" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="numberDecimal" android:singleLine="true" />
+        </com.google.android.material.textfield.TextInputLayout>
+        <com.google.android.material.textfield.TextInputLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="14dp" android:hint="@string/percent" app:startIconDrawable="@drawable/ic_percent" app:startIconTint="@color/ink" style="@style/Widget.Material3.TextInputLayout.FilledBox" app:boxBackgroundColor="@color/panel">
+            <com.google.android.material.textfield.TextInputEditText android:id="@+id/tip_percentage" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="numberDecimal" android:singleLine="true" />
+        </com.google.android.material.textfield.TextInputLayout>
+        <com.google.android.material.switchmaterial.SwitchMaterial android:id="@+id/round_up" android:layout_width="match_parent" android:layout_height="48dp" android:text="@string/round" android:textColor="@color/ink" android:layout_marginTop="18dp" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="@color/ink" android:text="@string/tip_amount" android:id="@+id/tip_result" android:gravity="center" android:textSize="22sp" android:textStyle="bold" android:layout_marginTop="22dp" />
+    </LinearLayout>
+</ScrollView>

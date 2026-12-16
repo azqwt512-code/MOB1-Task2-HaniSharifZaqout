@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Affirmations</string>
+    <string name="a1">I am strong.</string>
+    <string name="a2">I believe in myself.</string>
+    <string name="a3">Each day is a new opportunity.</string>
+    <string name="a4">I am resilient.</string>
+    <string name="a5">I can do hard things.</string>
+    <string name="a6">I can be kind to myself.</string>
+    <string name="a7">I am worthy of happiness.</string>
+    <string name="a8">I am grateful for what I have.</string>
+    <string name="a9">I learn from my mistakes.</string>
+    <string name="a10">I am enough.</string>
+</resources>
